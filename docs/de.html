@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TileBastion – Tower Defense mit Weichen, Gängen und schwebender Bastion</title>
+<meta name="description" content="TileBastion ist ein Tower-Defense-Roguelite in Entwicklung für Windows-PC. Lege Messinggänge und schalte mitten in der Welle die Weiche, um den Schwarm erneut an deinen Türmen vorbeizulenken.">
+<meta property="og:title" content="TileBastion">
+<meta property="og:description" content="TileBastion ist ein Tower-Defense-Roguelite in Entwicklung für Windows-PC. Lege Messinggänge und schalte mitten in der Welle die Weiche, um den Schwarm erneut an deinen Türmen vorbeizulenken.">
+<meta property="og:image" content="img/hero.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/icon.png">
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="alternate" hreflang="de" href="de.html">
+<style>
+:root{--bg:#100f1f;--panel:#1b1933;--brass:#f4d18a;--brass2:#c9974a;--turq:#6fe3d6;--text:#e9e4f5;--muted:#a9a3c4;--line:#3a3460}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--turq)}img,video{max-width:100%;height:auto;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+header.top{position:absolute;top:0;left:0;right:0;z-index:5}
+header.top .wrap{display:flex;justify-content:flex-end;gap:18px;padding-top:16px}
+header.top a{color:var(--text);text-decoration:none;font-size:15px;background:rgba(16,15,31,.65);padding:6px 12px;border-radius:8px;border:1px solid var(--line)}
+.hero{position:relative;min-height:88vh;display:flex;align-items:center;background:#100f1f url(img/hero.jpg) 70% center/cover no-repeat}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,15,31,.94) 0%,rgba(16,15,31,.86) 38%,rgba(16,15,31,.25) 70%,rgba(16,15,31,.1) 100%),linear-gradient(180deg,rgba(16,15,31,0) 70%,var(--bg) 100%)}
+.hero .inner{max-width:620px}
+@media (max-width:760px){.hero:after{background:linear-gradient(180deg,rgba(16,15,31,.55) 0%,rgba(16,15,31,.92) 55%,var(--bg) 100%)}.hero{align-items:flex-end}}
+.hero .wrap{position:relative;z-index:1;padding:90px 22px 56px;width:100%}
+.hero img.logo{width:min(520px,80vw);height:auto;filter:drop-shadow(0 4px 18px rgba(0,0,0,.6))}
+.badge{display:inline-block;font-size:14px;letter-spacing:.04em;color:var(--bg);background:var(--turq);border-radius:999px;padding:3px 12px;font-weight:600;margin:14px 0 6px}
+.tagline{color:var(--turq);font-size:19px;margin:4px 0 10px}
+.lead{max-width:680px;font-size:19px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.btn{display:inline-block;text-decoration:none;font-weight:600;padding:11px 20px;border-radius:10px;border:2px solid var(--brass);color:var(--bg);background:var(--brass)}
+.btn.ghost{background:transparent;color:var(--brass)}
+section{padding:64px 0}
+h2{font-family:Georgia,"Times New Roman",serif;color:var(--brass);font-size:34px;margin:0 0 14px;font-weight:600}
+h3{color:var(--brass);margin:12px 0 6px;font-size:21px}
+.video{border:2px solid var(--brass2);border-radius:14px;overflow:hidden;background:#000}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}@media (max-width:700px){.grid{grid-template-columns:1fr}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.card .txt{padding:4px 18px 18px}.card p{margin:0;color:var(--muted)}
+.split{display:grid;grid-template-columns:1.1fr 1fr;gap:30px;align-items:center}
+.split img{border-radius:14px;border:1px solid var(--line)}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}
+.gallery a{display:block;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+.gallery img{transition:transform .25s}.gallery a:hover img{transform:scale(1.03)}
+.note{color:var(--muted);font-size:15px}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:8px 22px;margin:0}
+dt{color:var(--brass);font-weight:600}dd{margin:0}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center}
+footer .wrap img{width:36px;height:36px;border-radius:8px}
+.minh-studio{text-align:center;font-size:14px;margin-top:22px}.minh-studio a{color:var(--muted)}.minh-studio img{width:240px;max-width:80%;height:auto;margin:6px auto 8px}
+@media (max-width:760px){.split{grid-template-columns:1fr}h2{font-size:28px}.hero{min-height:76vh}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.gallery img{transition:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a href="index.html" hreflang="en">English</a></div></header>
+<main>
+<section class="hero" aria-label="TileBastion">
+  <div class="wrap"><div class="inner">
+    <h1 style="margin:0"><img class="logo" src="img/logo.png" alt="TileBastion" width="1200" height="320"></h1>
+    <span class="badge">In Entwicklung · Windows-PC</span>
+    <p class="tagline">Schwebende Bastion aus Messing & Moos. Verteidige den Herzstein gegen die Nebelmilben.</p>
+    <p class="lead">Lege Messinggänge und schalte mitten in der Welle die Weiche, um den Schwarm erneut an deinen Türmen vorbeizulenken. Du planst mit drei Plättchen und bis zu zwei Bauzügen, bevor die nächste Welle anrollt.</p>
+    <div class="btns"><a class="btn" href="#trailer">Trailer ansehen</a><a class="btn ghost" href="#gallery">Bilder ansehen</a></div>
+  </div></div>
+</section>
+
+<section id="trailer"><div class="wrap">
+  <h2>Zwölf Sekunden, eine Entscheidung</h2>
+  <p class="lead">Dieselbe Stellung, dieselben Milben, zwei Wege: Auf dem kurzen Weg erreichen sie das Herz. Eine Sperre schickt sie über den Südbogen durch ein zweites Feuerfeld.</p>
+  <div class="video"><video controls preload="metadata" playsinline poster="img/poster_de.jpg" width="1920" height="1080"><source src="video/trailer_de.mp4" type="video/mp4"></video></div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>So spielt es sich</h2>
+  <div class="grid">
+<article class="card"><img src="img/de_lever_after.jpg" alt="Nach dem Umlegen: Die Milben nehmen den längeren Ast an den Türmen vorbei" loading="lazy" width="1600" height="900"><div class="txt"><h3>Baue vor, schalte im Kampf um</h3><p>Der Schwarm nimmt immer den kürzesten verbundenen Weg. Ein längerer Ast zahlt sich erst aus, wenn deine Türme ihn wirklich abdecken.</p></div></article>
+<article class="card"><img src="img/de_dock.jpg" alt="Drei Andockplätze für ein neues Inselstück" loading="lazy" width="1600" height="900"><div class="txt"><h3>Mach aus wenigen Zügen einen Plan</h3><p>Lege Gänge, stelle Türme oder spare ein Plättchen für später. Neue Inselstücke eröffnen andere Bauplätze.</p></div></article>
+<article class="card"><img src="img/de_relic.jpg" alt="Reliktwahl nach Welle 2" loading="lazy" width="1600" height="900"><div class="txt"><h3>Wähle deine Risiken</h3><p>Relikte verändern deinen Lauf. Vier Bastionen und höhere Eide stellen deine Verteidigung vor andere Probleme.</p></div></article>
+<article class="card"><img src="img/de_boss.jpg" alt="Der Nebelmonarch in Welle 12" loading="lazy" width="1600" height="900"><div class="txt"><h3>Halte bis zum Morgengrauen</h3><p>Überstehe zwölf Nachtwellen und entscheide den Kampf gegen den Nebelmonarchen.</p></div></article>
+  </div>
+</div></section>
+
+<section><div class="wrap split">
+  <div><h2>Stellwerk-Rätsel</h2><p>Ein kleines Rätsel im Hauptmenü zeigt die Grundidee: Setze den letzten Funkenmast und vergleiche den direkten Weg mit dem Weg über die Sperre. In dieser Stellung fällt der Herzstein auf dem direkten Weg von 22 auf 14, mit der Sperre nur auf 18.</p></div>
+  <img src="img/de_puzzle.jpg" alt="Stellwerk-Rätsel: Ergebnis mit Sperre" loading="lazy" width="1600" height="900">
+</div></section>
+
+<section id="gallery"><div class="wrap">
+  <h2>Bilder aus dem Spiel</h2>
+  <div class="gallery">
+<a href="img/de_lever.jpg"><img src="img/de_lever.jpg" alt="Weichenvorschau mitten in der Welle: türkise Pfeile zeigen die neu angebotene obere Route" loading="lazy" width="1600" height="900"></a>
+<a href="img/de_lever_after.jpg"><img src="img/de_lever_after.jpg" alt="Nach dem Umlegen: Die Milben nehmen den längeren Ast an den Türmen vorbei" loading="lazy" width="1600" height="900"></a>
+<a href="img/de_build.jpg"><img src="img/de_build.jpg" alt="Bauphase mit drei Handplättchen" loading="lazy" width="1600" height="900"></a>
+<a href="img/de_combat.jpg"><img src="img/de_combat.jpg" alt="Kampf in Welle 9" loading="lazy" width="1600" height="900"></a>
+<a href="img/de_relic.jpg"><img src="img/de_relic.jpg" alt="Reliktwahl nach Welle 2" loading="lazy" width="1600" height="900"></a>
+<a href="img/de_boss.jpg"><img src="img/de_boss.jpg" alt="Der Nebelmonarch in Welle 12" loading="lazy" width="1600" height="900"></a>
+  </div>
+  <p class="note">Alle Bilder sind während regulärer Partien aus der Spiel-Engine aufgenommen. Es wurde nichts übermalt.</p>
+</div></section>
+
+<section><div class="wrap split">
+  <div><h2>Auf einen Blick</h2><dl>
+<dt>Genre</dt><dd>Tower Defense, Roguelite, Plättchenlegen</dd>
+<dt>Plattform</dt><dd>Windows-PC (in Entwicklung)</dd>
+<dt>Läufe</dt><dd>12 Nachtwellen, 4 Bastionen, Eide als Schwierigkeitsstufen</dd>
+<dt>Außerdem</dt><dd>Tagesrunde, teilbare Seed-Codes, Stellwerk-Rätsel</dd>
+<dt>Steuerung</dt><dd>Maus und Tastatur; Gamepad-Unterstützung in Erprobung</dd>
+  </dl></div>
+  <div><h2>Stand</h2><p>TileBastion ist noch in Entwicklung. Erscheinungstermin und Preis stehen noch nicht fest. Diese Seite wird aktualisiert, sobald eine Shopseite online ist.</p></div>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <img src="img/icon.png" alt="" width="36" height="36">
+  <span>© 2026 Minh Nguyen Studios</span>
+  <span>Erstellt mit der Godot Engine.</span>
+  <span>Diese Seite setzt keine Cookies und lädt keine Inhalte von Drittanbietern.</span>
+  <a href="index.html">English</a>
+</div>
+<div class="minh-studio">
+<a href="https://minh.systems/" aria-label="Minh Nguyen Studios"><img src="https://minh.systems/brand/minh_studios_wortmarke_dunkel.svg" alt="Minh Nguyen Studios" width="240" height="52"></a>
+<a href="https://minh.systems/impressum/">Impressum</a> · <a href="https://minh.systems/datenschutz/">Datenschutz</a>
+</div></footer>
+</body>
+</html>
