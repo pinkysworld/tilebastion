@@ -6,10 +6,10 @@ HERE = Path(__file__).parent
 
 T = {
     "en": {
-        "file": "index.html", "other": "de.html", "other_label": "Deutsch", "html_lang": "en",
+        "file": "index.html", "ms": "en-us", "ms_alt": "Get it from Microsoft", "other": "de.html", "other_label": "Deutsch", "html_lang": "en",
         "title": "TileBastion – tower defense with switches, passages and a floating bastion",
-        "desc": "TileBastion is a tower-defense roguelite in development for Windows PC. Lay brass passages and throw a switch mid-wave to send the swarm past your towers again.",
-        "status": "In development · Windows PC",
+        "desc": "TileBastion is a tower-defense roguelite for Windows PC, available in the Microsoft Store. Lay brass passages and throw a switch mid-wave to send the swarm past your towers again.",
+        "status": "Out now · Windows PC",
         "tagline": "Floating bastion of brass & moss. Defend the heartstone against the fog mites.",
         "lead": "Lay brass passages, then throw a switch mid-wave to send the swarm past your towers again. You get three tiles and up to two building moves before the next wave hits.",
         "cta_trailer": "Watch the trailer", "cta_github": "See screenshots",
@@ -29,13 +29,13 @@ T = {
         "facts_h": "At a glance",
         "facts": [
             ("Genre", "Tower defense, roguelite, tile placement"),
-            ("Platform", "Windows PC (in development)"),
+            ("Platform", "Windows PC (Microsoft Store)"),
             ("Runs", "12 night waves, 4 bastions, oaths as difficulty levels"),
             ("Also included", "Daily run, seed codes to share, Switchyard Puzzle"),
             ("Controls", "Mouse and keyboard; gamepad support is being tested"),
         ],
-        "status_h": "Status",
-        "status_p": "TileBastion is still in development. There is no release date or price yet. This page will be updated once a store page is live.",
+        "status_h": "Get the game",
+        "status_p": "TileBastion is available for Windows PC in the Microsoft Store. The current price is shown on the store page.",
         "privacy_link": "Privacy", "privacy": "This page sets no cookies and loads no third-party content.",
         "made": "Made with the Godot Engine.",
         "alt": {"lever": "Switch preview mid-wave: turquoise arrows show the newly offered upper route", "lever_after": "After the switch: the mites take the longer branch past the towers",
@@ -43,10 +43,10 @@ T = {
                 "boss": "The Mist Monarch in wave 12", "build": "Build phase with three hand tiles", "puzzle": "Switchyard Puzzle: blockade route result"},
     },
     "de": {
-        "file": "de.html", "other": "index.html", "other_label": "English", "html_lang": "de",
+        "file": "de.html", "ms": "de-de", "ms_alt": "Download aus dem Microsoft Store", "other": "index.html", "other_label": "English", "html_lang": "de",
         "title": "TileBastion – Tower Defense mit Weichen, Gängen und schwebender Bastion",
-        "desc": "TileBastion ist ein Tower-Defense-Roguelite in Entwicklung für Windows-PC. Lege Messinggänge und schalte mitten in der Welle die Weiche, um den Schwarm erneut an deinen Türmen vorbeizulenken.",
-        "status": "In Entwicklung · Windows-PC",
+        "desc": "TileBastion ist ein Tower-Defense-Roguelite für Windows-PC, erhältlich im Microsoft Store. Lege Messinggänge und schalte mitten in der Welle die Weiche, um den Schwarm erneut an deinen Türmen vorbeizulenken.",
+        "status": "Jetzt erhältlich · Windows-PC",
         "tagline": "Schwebende Bastion aus Messing & Moos. Verteidige den Herzstein gegen die Nebelmilben.",
         "lead": "Lege Messinggänge und schalte mitten in der Welle die Weiche, um den Schwarm erneut an deinen Türmen vorbeizulenken. Du planst mit drei Plättchen und bis zu zwei Bauzügen, bevor die nächste Welle anrollt.",
         "cta_trailer": "Trailer ansehen", "cta_github": "Bilder ansehen",
@@ -66,13 +66,13 @@ T = {
         "facts_h": "Auf einen Blick",
         "facts": [
             ("Genre", "Tower Defense, Roguelite, Plättchenlegen"),
-            ("Plattform", "Windows-PC (in Entwicklung)"),
+            ("Plattform", "Windows-PC (Microsoft Store)"),
             ("Läufe", "12 Nachtwellen, 4 Bastionen, Eide als Schwierigkeitsstufen"),
             ("Außerdem", "Tagesrunde, teilbare Seed-Codes, Stellwerk-Rätsel"),
             ("Steuerung", "Maus und Tastatur; Gamepad-Unterstützung in Erprobung"),
         ],
-        "status_h": "Stand",
-        "status_p": "TileBastion ist noch in Entwicklung. Erscheinungstermin und Preis stehen noch nicht fest. Diese Seite wird aktualisiert, sobald eine Shopseite online ist.",
+        "status_h": "Spiel holen",
+        "status_p": "TileBastion ist für Windows-PC im Microsoft Store erhältlich. Den aktuellen Preis zeigt die Store-Seite.",
         "privacy_link": "Datenschutz", "privacy": "Diese Seite setzt keine Cookies und lädt keine Inhalte von Drittanbietern.",
         "made": "Erstellt mit der Godot Engine.",
         "alt": {"lever": "Weichenvorschau mitten in der Welle: türkise Pfeile zeigen die neu angebotene obere Route", "lever_after": "Nach dem Umlegen: Die Milben nehmen den längeren Ast an den Türmen vorbei",
@@ -102,6 +102,7 @@ header.top a{color:var(--text);text-decoration:none;font-size:15px;background:rg
 .lead{max-width:680px;font-size:19px}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
 .btn{display:inline-block;text-decoration:none;font-weight:600;padding:11px 20px;border-radius:10px;border:2px solid var(--brass);color:var(--bg);background:var(--brass)}
+.ms img{height:52px;width:auto}
 .btn.ghost{background:transparent;color:var(--brass)}
 section{padding:64px 0}
 h2{font-family:Georgia,"Times New Roman",serif;color:var(--brass);font-size:34px;margin:0 0 14px;font-weight:600}
@@ -136,6 +137,8 @@ def page(lang: str) -> str:
     gal = "\n".join(
         f'<a href="img/{lang}_{k}.jpg"><img src="img/{lang}_{k}.jpg" alt="{alt[k]}" loading="lazy" width="1600" height="900"></a>'
         for k in ["lever", "lever_after", "build", "combat", "relic", "boss"])
+    ms = (f'<a class="ms" href="https://apps.microsoft.com/detail/9P6Z8G17C1JF?hl={t["ms"]}" target="_blank" rel="noopener">'
+          f'<img src="img/ms-store-{lang}.svg" alt="{t["ms_alt"]}" width="200" height="72"></a>')
     facts = "\n".join(f"<dt>{a}</dt><dd>{b}</dd>" for a, b in t["facts"])
     return f"""<!DOCTYPE html>
 <html lang="{t['html_lang']}">
@@ -162,7 +165,7 @@ def page(lang: str) -> str:
     <span class="badge">{t['status']}</span>
     <p class="tagline">{t['tagline']}</p>
     <p class="lead">{t['lead']}</p>
-    <div class="btns"><a class="btn" href="#trailer">{t['cta_trailer']}</a><a class="btn ghost" href="#gallery">{t['cta_github']}</a></div>
+    <div class="btns">{ms}<a class="btn" href="#trailer">{t['cta_trailer']}</a><a class="btn ghost" href="#gallery">{t['cta_github']}</a></div>
   </div></div>
 </section>
 
@@ -196,7 +199,7 @@ def page(lang: str) -> str:
   <div><h2>{t['facts_h']}</h2><dl>
 {facts}
   </dl></div>
-  <div><h2>{t['status_h']}</h2><p>{t['status_p']}</p></div>
+  <div><h2>{t['status_h']}</h2><p>{t['status_p']}</p><div class="btns">{ms}</div></div>
 </div></section>
 </main>
 <footer><div class="wrap">
