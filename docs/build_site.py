@@ -86,16 +86,16 @@ CSS = """
 :root{--bg:#100f1f;--panel:#1b1933;--brass:#f4d18a;--brass2:#c9974a;--turq:#6fe3d6;--text:#e9e4f5;--muted:#a9a3c4;--line:#3a3460}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-a{color:var(--turq)}img,video{max-width:100%;height:auto;display:block}
+a{color:var(--turq)}a:focus-visible,video:focus-visible{outline:3px solid var(--turq);outline-offset:3px}img,video{max-width:100%;height:auto;display:block}
 .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
 header.top{position:absolute;top:0;left:0;right:0;z-index:5}
 header.top .wrap{display:flex;justify-content:flex-end;gap:18px;padding-top:16px}
-header.top a{color:var(--text);text-decoration:none;font-size:15px;background:rgba(16,15,31,.65);padding:6px 12px;border-radius:8px;border:1px solid var(--line)}
-.hero{position:relative;min-height:88vh;display:flex;align-items:center;background:#100f1f url(img/hero.jpg) 70% center/cover no-repeat}
+header.top a{display:inline-flex;align-items:center;min-height:44px;color:var(--text);text-decoration:none;font-size:15px;background:rgba(16,15,31,.65);padding:6px 12px;border-radius:8px;border:1px solid var(--line)}
+.hero{position:relative;min-height:min(760px,85vh);display:flex;align-items:center;background:#100f1f url(img/hero.jpg) 70% center/cover no-repeat}
 .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,15,31,.94) 0%,rgba(16,15,31,.86) 38%,rgba(16,15,31,.25) 70%,rgba(16,15,31,.1) 100%),linear-gradient(180deg,rgba(16,15,31,0) 70%,var(--bg) 100%)}
 .hero .inner{max-width:620px}
 @media (max-width:760px){.hero:after{background:linear-gradient(180deg,rgba(16,15,31,.55) 0%,rgba(16,15,31,.92) 55%,var(--bg) 100%)}.hero{align-items:flex-end}}
-.hero .wrap{position:relative;z-index:1;padding:90px 22px 56px;width:100%}
+.hero .wrap{position:relative;z-index:1;padding:90px 22px 44px;width:100%}
 .hero img.logo{width:min(520px,80vw);height:auto;filter:drop-shadow(0 4px 18px rgba(0,0,0,.6))}
 .badge{display:inline-block;font-size:14px;letter-spacing:.04em;color:var(--bg);background:var(--turq);border-radius:999px;padding:3px 12px;font-weight:600;margin:14px 0 6px}
 .tagline{color:var(--turq);font-size:19px;margin:4px 0 10px}
@@ -103,7 +103,10 @@ header.top a{color:var(--text);text-decoration:none;font-size:15px;background:rg
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
 .btn{display:inline-block;text-decoration:none;font-weight:600;padding:11px 20px;border-radius:10px;border:2px solid var(--brass);color:var(--bg);background:var(--brass)}
 .ms img{height:52px;width:auto}
-.btn.ghost{background:transparent;color:var(--brass)}
+.btn.ghost{background:rgba(16,15,31,.64);color:var(--brass)}
+.hero .gallery-link{display:inline-flex;align-items:center;min-height:44px;padding:4px 2px;color:var(--brass);font-size:15px;text-underline-offset:4px;margin-top:3px}
+#trailer{padding-top:32px}
+#trailer p{max-width:60ch;margin-bottom:24px}
 section{padding:64px 0}
 h2{font-family:Georgia,"Times New Roman",serif;color:var(--brass);font-size:34px;margin:0 0 14px;font-weight:600}
 h3{color:var(--brass);margin:12px 0 6px;font-size:21px}
@@ -123,7 +126,15 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);f
 footer .wrap{display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center}
 footer .wrap img{width:36px;height:36px;border-radius:8px}
 .minh-studio{text-align:center;font-size:14px;margin-top:22px}.minh-studio a{color:var(--muted)}.minh-studio img{width:240px;max-width:80%;height:auto;margin:6px auto 8px}
-@media (max-width:760px){.split{grid-template-columns:1fr}h2{font-size:28px}.hero{min-height:76vh}}
+@media (max-width:760px){
+.split{grid-template-columns:1fr}h2{font-size:28px}.hero{min-height:0}
+.hero .wrap{padding-top:100px;padding-bottom:22px}
+.hero .tagline,.hero .lead{font-size:17px}
+.hero .lead{max-width:42ch;margin:12px 0}
+.hero .btns{display:grid;grid-template-columns:minmax(0,320px);gap:10px}
+.hero .btn{text-align:center;padding:11px 12px}
+#trailer{padding-top:24px}
+}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.gallery img{transition:none}}
 """
 
@@ -165,7 +176,8 @@ def page(lang: str) -> str:
     <span class="badge">{t['status']}</span>
     <p class="tagline">{t['tagline']}</p>
     <p class="lead">{t['lead']}</p>
-    <div class="btns"><a class="btn" href="https://apps.microsoft.com/detail/9P6Z8G17C1JF?hl={t['ms']}" target="_blank" rel="noopener">{t['cta_store']}</a><a class="btn ghost" href="#trailer">{t['cta_trailer']}</a><a class="btn ghost" href="#gallery">{t['cta_github']}</a></div>
+    <div class="btns"><a class="btn" href="https://apps.microsoft.com/detail/9P6Z8G17C1JF?hl={t['ms']}" target="_blank" rel="noopener">{t['cta_store']}</a><a class="btn ghost" href="#trailer">{t['cta_trailer']}</a></div>
+    <a class="gallery-link" href="#gallery">{t['cta_github']}</a>
   </div></div>
 </section>
 
