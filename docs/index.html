@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TileBastion – tower defense with switches, passages and a floating bastion</title>
-<meta name="description" content="TileBastion is a tower-defense roguelite for Windows PC, available in the Microsoft Store. Lay brass passages and throw a switch mid-wave to send the swarm past your towers again.">
+<meta name="description" content="TileBastion is a tower-defense roguelite for Windows PC, available in the Microsoft Store. Use a hand of tiles to build passages and give your towers a clear shot.">
 <meta property="og:title" content="TileBastion">
-<meta property="og:description" content="TileBastion is a tower-defense roguelite for Windows PC, available in the Microsoft Store. Lay brass passages and throw a switch mid-wave to send the swarm past your towers again.">
+<meta property="og:description" content="TileBastion is a tower-defense roguelite for Windows PC, available in the Microsoft Store. Use a hand of tiles to build passages and give your towers a clear shot.">
 <meta property="og:image" content="img/hero.jpg">
 <meta property="og:type" content="website">
 <link rel="icon" href="img/icon.png">
@@ -43,7 +43,7 @@ h3{color:var(--brass);margin:12px 0 6px;font-size:21px}
 .card .txt{padding:4px 18px 18px}.card p{margin:0;color:var(--muted)}
 .split{display:grid;grid-template-columns:1.1fr 1fr;gap:30px;align-items:center}
 .split img{border-radius:14px;border:1px solid var(--line)}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:16px}
 .gallery a{display:block;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
 .gallery img{transition:transform .25s}.gallery a:hover img{transform:scale(1.03)}
 .note{color:var(--muted);font-size:15px}
@@ -64,9 +64,9 @@ footer .wrap img{width:36px;height:36px;border-radius:8px}
   <div class="wrap"><div class="inner">
     <h1 style="margin:0"><img class="logo" src="img/logo.png" alt="TileBastion" width="1200" height="320"></h1>
     <span class="badge">Out now · Windows PC</span>
-    <p class="tagline">Floating bastion of brass & moss. Defend the heartstone against the fog mites.</p>
-    <p class="lead">Lay brass passages, then throw a switch mid-wave to send the swarm past your towers again. You get three tiles and up to two building moves before the next wave hits.</p>
-    <div class="btns"><a class="ms" href="https://apps.microsoft.com/detail/9P6Z8G17C1JF?hl=en-us" target="_blank" rel="noopener"><img src="img/ms-store-en.svg" alt="Get it from Microsoft" width="200" height="72"></a><a class="btn" href="#trailer">Watch the trailer</a><a class="btn ghost" href="#gallery">See screenshots</a></div>
+    <p class="tagline">Tower defense with a hand of tiles.</p>
+    <p class="lead">Three tiles, up to two builds before the next wave. Do you place another tower, or give the ones you have another shot at the swarm?</p>
+    <div class="btns"><a class="btn" href="https://apps.microsoft.com/detail/9P6Z8G17C1JF?hl=en-us" target="_blank" rel="noopener">View on Microsoft Store</a><a class="btn ghost" href="#trailer">Watch the 12-second clip</a><a class="btn ghost" href="#gallery">See screenshots</a></div>
   </div></div>
 </section>
 
@@ -79,15 +79,15 @@ footer .wrap img{width:36px;height:36px;border-radius:8px}
 <section><div class="wrap">
   <h2>How it plays</h2>
   <div class="grid">
-<article class="card"><img src="img/en_lever_after.jpg" alt="After the switch: the mites take the longer branch past the towers" loading="lazy" width="1600" height="900"><div class="txt"><h3>Build first, switch mid-wave</h3><p>The swarm always takes the shortest connected route. A longer branch only pays off when your towers actually cover it.</p></div></article>
+<article class="card"><img src="img/en_lever_after.jpg" alt="After the switch: the mites take the longer branch past the towers" loading="lazy" width="1600" height="900"><div class="txt"><h3>Make a detour count</h3><p>When the board gives you a choice of routes, throw a switch mid-wave. A longer route is worth it if your towers can reach it.</p></div></article>
 <article class="card"><img src="img/en_dock.jpg" alt="Three docking spots for a new island piece" loading="lazy" width="1600" height="900"><div class="txt"><h3>Make each move count</h3><p>Lay passages, place towers or save a tile for later. Docking a new island piece opens up fresh building space.</p></div></article>
-<article class="card"><img src="img/en_relic.jpg" alt="Relic choice after wave 2" loading="lazy" width="1600" height="900"><div class="txt"><h3>Choose your risks</h3><p>Relics change each run. Four bastions and harder oaths put different pressures on your defenses.</p></div></article>
+<article class="card"><img src="img/en_relic.jpg" alt="Relic choice after wave 2" loading="lazy" width="1600" height="900"><div class="txt"><h3>Pick a relic after wave 2</h3><p>Choose a relic after the second wave. Try a different starting layout on each of the four bastions, or raise the difficulty with an oath.</p></div></article>
 <article class="card"><img src="img/en_boss.jpg" alt="The Mist Monarch in wave 12" loading="lazy" width="1600" height="900"><div class="txt"><h3>Hold until dawn</h3><p>Survive twelve night waves and take on the Mist Monarch.</p></div></article>
   </div>
 </div></section>
 
 <section><div class="wrap split">
-  <div><h2>Switchyard Puzzle</h2><p>A small puzzle in the main menu shows the core idea: place the last spark mast, then compare the direct route with the blockade route. In this position the heartstone drops from 22 to 14 on the direct route and only to 18 with the blockade.</p></div>
+  <div><h2>Switchyard Puzzle</h2><p>Try the Switchyard Puzzle from the main menu. You start with 22 heartstone points. Place the last spark mast and take the direct route: you finish with 14. Force the swarm around the blockade and into a second field of fire: you finish with 18.</p></div>
   <img src="img/en_puzzle.jpg" alt="Switchyard Puzzle: blockade route result" loading="lazy" width="1600" height="900">
 </div></section>
 
@@ -101,7 +101,7 @@ footer .wrap img{width:36px;height:36px;border-radius:8px}
 <a href="img/en_relic.jpg"><img src="img/en_relic.jpg" alt="Relic choice after wave 2" loading="lazy" width="1600" height="900"></a>
 <a href="img/en_boss.jpg"><img src="img/en_boss.jpg" alt="The Mist Monarch in wave 12" loading="lazy" width="1600" height="900"></a>
   </div>
-  <p class="note">All screenshots are captured from the game engine during regular play. Nothing is painted over.</p>
+  <p class="note">Screenshots captured in the game.</p>
 </div></section>
 
 <section><div class="wrap split">

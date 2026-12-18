@@ -8,24 +8,24 @@ T = {
     "en": {
         "file": "index.html", "ms": "en-us", "ms_alt": "Get it from Microsoft", "other": "de.html", "other_label": "Deutsch", "html_lang": "en",
         "title": "TileBastion – tower defense with switches, passages and a floating bastion",
-        "desc": "TileBastion is a tower-defense roguelite for Windows PC, available in the Microsoft Store. Lay brass passages and throw a switch mid-wave to send the swarm past your towers again.",
+        "desc": "TileBastion is a tower-defense roguelite for Windows PC, available in the Microsoft Store. Use a hand of tiles to build passages and give your towers a clear shot.",
         "status": "Out now · Windows PC",
-        "tagline": "Floating bastion of brass & moss. Defend the heartstone against the fog mites.",
-        "lead": "Lay brass passages, then throw a switch mid-wave to send the swarm past your towers again. You get three tiles and up to two building moves before the next wave hits.",
-        "cta_trailer": "Watch the trailer", "cta_github": "See screenshots",
+        "tagline": "Tower defense with a hand of tiles.",
+        "lead": "Three tiles, up to two builds before the next wave. Do you place another tower, or give the ones you have another shot at the swarm?",
+        "cta_store": "View on Microsoft Store", "cta_trailer": "Watch the 12-second clip", "cta_github": "See screenshots",
         "trailer_h": "Twelve seconds, one decision",
         "trailer_p": "The same position, the same mites, two routes: on the short route they reach the heart. A blockade sends them along the southern loop through a second field of fire.",
         "features_h": "How it plays",
         "features": [
-            ("Build first, switch mid-wave", "The swarm always takes the shortest connected route. A longer branch only pays off when your towers actually cover it.", "lever_after"),
+            ("Make a detour count", "When the board gives you a choice of routes, throw a switch mid-wave. A longer route is worth it if your towers can reach it.", "lever_after"),
             ("Make each move count", "Lay passages, place towers or save a tile for later. Docking a new island piece opens up fresh building space.", "dock"),
-            ("Choose your risks", "Relics change each run. Four bastions and harder oaths put different pressures on your defenses.", "relic"),
+            ("Pick a relic after wave 2", "Choose a relic after the second wave. Try a different starting layout on each of the four bastions, or raise the difficulty with an oath.", "relic"),
             ("Hold until dawn", "Survive twelve night waves and take on the Mist Monarch.", "boss"),
         ],
         "puzzle_h": "Switchyard Puzzle",
-        "puzzle_p": "A small puzzle in the main menu shows the core idea: place the last spark mast, then compare the direct route with the blockade route. In this position the heartstone drops from 22 to 14 on the direct route and only to 18 with the blockade.",
+        "puzzle_p": "Try the Switchyard Puzzle from the main menu. You start with 22 heartstone points. Place the last spark mast and take the direct route: you finish with 14. Force the swarm around the blockade and into a second field of fire: you finish with 18.",
         "gallery_h": "Screenshots",
-        "gallery_note": "All screenshots are captured from the game engine during regular play. Nothing is painted over.",
+        "gallery_note": "Screenshots captured in the game.",
         "facts_h": "At a glance",
         "facts": [
             ("Genre", "Tower defense, roguelite, tile placement"),
@@ -45,24 +45,24 @@ T = {
     "de": {
         "file": "de.html", "ms": "de-de", "ms_alt": "Download aus dem Microsoft Store", "other": "index.html", "other_label": "English", "html_lang": "de",
         "title": "TileBastion – Tower Defense mit Weichen, Gängen und schwebender Bastion",
-        "desc": "TileBastion ist ein Tower-Defense-Roguelite für Windows-PC, erhältlich im Microsoft Store. Lege Messinggänge und schalte mitten in der Welle die Weiche, um den Schwarm erneut an deinen Türmen vorbeizulenken.",
+        "desc": "TileBastion ist ein Tower-Defense-Roguelite für Windows-PC, erhältlich im Microsoft Store. Lege aus wenigen Plättchen Gänge und verschaffe deinen Türmen freie Schussbahn.",
         "status": "Jetzt erhältlich · Windows-PC",
-        "tagline": "Schwebende Bastion aus Messing & Moos. Verteidige den Herzstein gegen die Nebelmilben.",
-        "lead": "Lege Messinggänge und schalte mitten in der Welle die Weiche, um den Schwarm erneut an deinen Türmen vorbeizulenken. Du planst mit drei Plättchen und bis zu zwei Bauzügen, bevor die nächste Welle anrollt.",
-        "cta_trailer": "Trailer ansehen", "cta_github": "Bilder ansehen",
+        "tagline": "Tower Defense mit Plättchen auf der Hand.",
+        "lead": "Drei Plättchen, bis zu zwei Bauzüge vor der nächsten Welle. Stellst du noch einen Turm auf oder lenkst du den Schwarm so, dass die vorhandenen Türme länger feuern können?",
+        "cta_store": "Zum Microsoft Store", "cta_trailer": "12-Sekunden-Clip ansehen", "cta_github": "Bilder ansehen",
         "trailer_h": "Zwölf Sekunden, eine Entscheidung",
         "trailer_p": "Dieselbe Stellung, dieselben Milben, zwei Wege: Auf dem kurzen Weg erreichen sie das Herz. Eine Sperre schickt sie über den Südbogen durch ein zweites Feuerfeld.",
         "features_h": "So spielt es sich",
         "features": [
-            ("Baue vor, schalte im Kampf um", "Der Schwarm nimmt immer den kürzesten verbundenen Weg. Ein längerer Ast zahlt sich erst aus, wenn deine Türme ihn wirklich abdecken.", "lever_after"),
+            ("Wann sich ein Umweg lohnt", "Wenn eine zweite Route offensteht, kannst du die Weiche mitten in der Welle umlegen. Ein längerer Weg hilft dir, wenn er an deinen Türmen vorbeiführt.", "lever_after"),
             ("Mach aus wenigen Zügen einen Plan", "Lege Gänge, stelle Türme oder spare ein Plättchen für später. Neue Inselstücke eröffnen andere Bauplätze.", "dock"),
-            ("Wähle deine Risiken", "Relikte verändern deinen Lauf. Vier Bastionen und höhere Eide stellen deine Verteidigung vor andere Probleme.", "relic"),
+            ("Ein Relikt nach Welle 2", "Nach der zweiten Welle wählst du ein Relikt. Die vier Bastionen haben unterschiedliche Startkarten. Mit einem höheren Eid erhöhst du die Schwierigkeit.", "relic"),
             ("Halte bis zum Morgengrauen", "Überstehe zwölf Nachtwellen und entscheide den Kampf gegen den Nebelmonarchen.", "boss"),
         ],
         "puzzle_h": "Stellwerk-Rätsel",
-        "puzzle_p": "Ein kleines Rätsel im Hauptmenü zeigt die Grundidee: Setze den letzten Funkenmast und vergleiche den direkten Weg mit dem Weg über die Sperre. In dieser Stellung fällt der Herzstein auf dem direkten Weg von 22 auf 14, mit der Sperre nur auf 18.",
+        "puzzle_p": "Probiere das Stellwerk-Rätsel im Hauptmenü. Dein Herzstein startet mit 22 Punkten. Setzt du den letzten Funkenmast und lässt den Schwarm direkt durch, bleiben 14. Zwingst du ihn mit einer Sperre durch ein zweites Feuerfeld, bleiben 18.",
         "gallery_h": "Bilder aus dem Spiel",
-        "gallery_note": "Alle Bilder sind während regulärer Partien aus der Spiel-Engine aufgenommen. Es wurde nichts übermalt.",
+        "gallery_note": "Die Screenshots zeigen echte Spielsituationen.",
         "facts_h": "Auf einen Blick",
         "facts": [
             ("Genre", "Tower Defense, Roguelite, Plättchenlegen"),
@@ -113,7 +113,7 @@ h3{color:var(--brass);margin:12px 0 6px;font-size:21px}
 .card .txt{padding:4px 18px 18px}.card p{margin:0;color:var(--muted)}
 .split{display:grid;grid-template-columns:1.1fr 1fr;gap:30px;align-items:center}
 .split img{border-radius:14px;border:1px solid var(--line)}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:16px}
 .gallery a{display:block;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
 .gallery img{transition:transform .25s}.gallery a:hover img{transform:scale(1.03)}
 .note{color:var(--muted);font-size:15px}
@@ -165,7 +165,7 @@ def page(lang: str) -> str:
     <span class="badge">{t['status']}</span>
     <p class="tagline">{t['tagline']}</p>
     <p class="lead">{t['lead']}</p>
-    <div class="btns">{ms}<a class="btn" href="#trailer">{t['cta_trailer']}</a><a class="btn ghost" href="#gallery">{t['cta_github']}</a></div>
+    <div class="btns"><a class="btn" href="https://apps.microsoft.com/detail/9P6Z8G17C1JF?hl={t['ms']}" target="_blank" rel="noopener">{t['cta_store']}</a><a class="btn ghost" href="#trailer">{t['cta_trailer']}</a><a class="btn ghost" href="#gallery">{t['cta_github']}</a></div>
   </div></div>
 </section>
 

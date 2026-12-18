@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TileBastion – Tower Defense mit Weichen, Gängen und schwebender Bastion</title>
-<meta name="description" content="TileBastion ist ein Tower-Defense-Roguelite für Windows-PC, erhältlich im Microsoft Store. Lege Messinggänge und schalte mitten in der Welle die Weiche, um den Schwarm erneut an deinen Türmen vorbeizulenken.">
+<meta name="description" content="TileBastion ist ein Tower-Defense-Roguelite für Windows-PC, erhältlich im Microsoft Store. Lege aus wenigen Plättchen Gänge und verschaffe deinen Türmen freie Schussbahn.">
 <meta property="og:title" content="TileBastion">
-<meta property="og:description" content="TileBastion ist ein Tower-Defense-Roguelite für Windows-PC, erhältlich im Microsoft Store. Lege Messinggänge und schalte mitten in der Welle die Weiche, um den Schwarm erneut an deinen Türmen vorbeizulenken.">
+<meta property="og:description" content="TileBastion ist ein Tower-Defense-Roguelite für Windows-PC, erhältlich im Microsoft Store. Lege aus wenigen Plättchen Gänge und verschaffe deinen Türmen freie Schussbahn.">
 <meta property="og:image" content="img/hero.jpg">
 <meta property="og:type" content="website">
 <link rel="icon" href="img/icon.png">
@@ -43,7 +43,7 @@ h3{color:var(--brass);margin:12px 0 6px;font-size:21px}
 .card .txt{padding:4px 18px 18px}.card p{margin:0;color:var(--muted)}
 .split{display:grid;grid-template-columns:1.1fr 1fr;gap:30px;align-items:center}
 .split img{border-radius:14px;border:1px solid var(--line)}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:16px}
 .gallery a{display:block;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
 .gallery img{transition:transform .25s}.gallery a:hover img{transform:scale(1.03)}
 .note{color:var(--muted);font-size:15px}
@@ -64,9 +64,9 @@ footer .wrap img{width:36px;height:36px;border-radius:8px}
   <div class="wrap"><div class="inner">
     <h1 style="margin:0"><img class="logo" src="img/logo.png" alt="TileBastion" width="1200" height="320"></h1>
     <span class="badge">Jetzt erhältlich · Windows-PC</span>
-    <p class="tagline">Schwebende Bastion aus Messing & Moos. Verteidige den Herzstein gegen die Nebelmilben.</p>
-    <p class="lead">Lege Messinggänge und schalte mitten in der Welle die Weiche, um den Schwarm erneut an deinen Türmen vorbeizulenken. Du planst mit drei Plättchen und bis zu zwei Bauzügen, bevor die nächste Welle anrollt.</p>
-    <div class="btns"><a class="ms" href="https://apps.microsoft.com/detail/9P6Z8G17C1JF?hl=de-de" target="_blank" rel="noopener"><img src="img/ms-store-de.svg" alt="Download aus dem Microsoft Store" width="200" height="72"></a><a class="btn" href="#trailer">Trailer ansehen</a><a class="btn ghost" href="#gallery">Bilder ansehen</a></div>
+    <p class="tagline">Tower Defense mit Plättchen auf der Hand.</p>
+    <p class="lead">Drei Plättchen, bis zu zwei Bauzüge vor der nächsten Welle. Stellst du noch einen Turm auf oder lenkst du den Schwarm so, dass die vorhandenen Türme länger feuern können?</p>
+    <div class="btns"><a class="btn" href="https://apps.microsoft.com/detail/9P6Z8G17C1JF?hl=de-de" target="_blank" rel="noopener">Zum Microsoft Store</a><a class="btn ghost" href="#trailer">12-Sekunden-Clip ansehen</a><a class="btn ghost" href="#gallery">Bilder ansehen</a></div>
   </div></div>
 </section>
 
@@ -79,15 +79,15 @@ footer .wrap img{width:36px;height:36px;border-radius:8px}
 <section><div class="wrap">
   <h2>So spielt es sich</h2>
   <div class="grid">
-<article class="card"><img src="img/de_lever_after.jpg" alt="Nach dem Umlegen: Die Milben nehmen den längeren Ast an den Türmen vorbei" loading="lazy" width="1600" height="900"><div class="txt"><h3>Baue vor, schalte im Kampf um</h3><p>Der Schwarm nimmt immer den kürzesten verbundenen Weg. Ein längerer Ast zahlt sich erst aus, wenn deine Türme ihn wirklich abdecken.</p></div></article>
+<article class="card"><img src="img/de_lever_after.jpg" alt="Nach dem Umlegen: Die Milben nehmen den längeren Ast an den Türmen vorbei" loading="lazy" width="1600" height="900"><div class="txt"><h3>Wann sich ein Umweg lohnt</h3><p>Wenn eine zweite Route offensteht, kannst du die Weiche mitten in der Welle umlegen. Ein längerer Weg hilft dir, wenn er an deinen Türmen vorbeiführt.</p></div></article>
 <article class="card"><img src="img/de_dock.jpg" alt="Drei Andockplätze für ein neues Inselstück" loading="lazy" width="1600" height="900"><div class="txt"><h3>Mach aus wenigen Zügen einen Plan</h3><p>Lege Gänge, stelle Türme oder spare ein Plättchen für später. Neue Inselstücke eröffnen andere Bauplätze.</p></div></article>
-<article class="card"><img src="img/de_relic.jpg" alt="Reliktwahl nach Welle 2" loading="lazy" width="1600" height="900"><div class="txt"><h3>Wähle deine Risiken</h3><p>Relikte verändern deinen Lauf. Vier Bastionen und höhere Eide stellen deine Verteidigung vor andere Probleme.</p></div></article>
+<article class="card"><img src="img/de_relic.jpg" alt="Reliktwahl nach Welle 2" loading="lazy" width="1600" height="900"><div class="txt"><h3>Ein Relikt nach Welle 2</h3><p>Nach der zweiten Welle wählst du ein Relikt. Die vier Bastionen haben unterschiedliche Startkarten. Mit einem höheren Eid erhöhst du die Schwierigkeit.</p></div></article>
 <article class="card"><img src="img/de_boss.jpg" alt="Der Nebelmonarch in Welle 12" loading="lazy" width="1600" height="900"><div class="txt"><h3>Halte bis zum Morgengrauen</h3><p>Überstehe zwölf Nachtwellen und entscheide den Kampf gegen den Nebelmonarchen.</p></div></article>
   </div>
 </div></section>
 
 <section><div class="wrap split">
-  <div><h2>Stellwerk-Rätsel</h2><p>Ein kleines Rätsel im Hauptmenü zeigt die Grundidee: Setze den letzten Funkenmast und vergleiche den direkten Weg mit dem Weg über die Sperre. In dieser Stellung fällt der Herzstein auf dem direkten Weg von 22 auf 14, mit der Sperre nur auf 18.</p></div>
+  <div><h2>Stellwerk-Rätsel</h2><p>Probiere das Stellwerk-Rätsel im Hauptmenü. Dein Herzstein startet mit 22 Punkten. Setzt du den letzten Funkenmast und lässt den Schwarm direkt durch, bleiben 14. Zwingst du ihn mit einer Sperre durch ein zweites Feuerfeld, bleiben 18.</p></div>
   <img src="img/de_puzzle.jpg" alt="Stellwerk-Rätsel: Ergebnis mit Sperre" loading="lazy" width="1600" height="900">
 </div></section>
 
@@ -101,7 +101,7 @@ footer .wrap img{width:36px;height:36px;border-radius:8px}
 <a href="img/de_relic.jpg"><img src="img/de_relic.jpg" alt="Reliktwahl nach Welle 2" loading="lazy" width="1600" height="900"></a>
 <a href="img/de_boss.jpg"><img src="img/de_boss.jpg" alt="Der Nebelmonarch in Welle 12" loading="lazy" width="1600" height="900"></a>
   </div>
-  <p class="note">Alle Bilder sind während regulärer Partien aus der Spiel-Engine aufgenommen. Es wurde nichts übermalt.</p>
+  <p class="note">Die Screenshots zeigen echte Spielsituationen.</p>
 </div></section>
 
 <section><div class="wrap split">
