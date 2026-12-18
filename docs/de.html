@@ -12,6 +12,8 @@
 <link rel="icon" href="img/icon.png">
 <link rel="alternate" hreflang="en" href="index.html">
 <link rel="alternate" hreflang="de" href="de.html">
+<link rel="alternate" hreflang="fr" href="fr.html">
+<link rel="alternate" hreflang="es" href="es.html">
 <style>
 :root{--bg:#100f1f;--panel:#1b1933;--brass:#f4d18a;--brass2:#c9974a;--turq:#6fe3d6;--text:#e9e4f5;--muted:#a9a3c4;--line:#3a3460}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
@@ -19,8 +21,9 @@ body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 system-ui,-ap
 a{color:var(--turq)}a:focus-visible,video:focus-visible{outline:3px solid var(--turq);outline-offset:3px}img,video{max-width:100%;height:auto;display:block}
 .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
 header.top{position:absolute;top:0;left:0;right:0;z-index:5}
-header.top .wrap{display:flex;justify-content:flex-end;gap:18px;padding-top:16px}
-header.top a{display:inline-flex;align-items:center;min-height:44px;color:var(--text);text-decoration:none;font-size:15px;background:rgba(16,15,31,.65);padding:6px 12px;border-radius:8px;border:1px solid var(--line)}
+header.top .wrap{display:flex;justify-content:flex-end;gap:7px;flex-wrap:wrap;padding-top:16px}
+header.top a{display:inline-flex;align-items:center;min-height:44px;color:var(--text);text-decoration:none;font-size:15px;background:rgba(16,15,31,.65);padding:6px 9px;border-radius:8px;border:1px solid var(--line)}
+header.top a[aria-current]{background:var(--brass);color:var(--bg);border-color:var(--brass)}
 .hero{position:relative;min-height:min(760px,85vh);display:flex;align-items:center;background:#100f1f url(img/hero.jpg) 70% center/cover no-repeat}
 .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,15,31,.94) 0%,rgba(16,15,31,.86) 38%,rgba(16,15,31,.25) 70%,rgba(16,15,31,.1) 100%),linear-gradient(180deg,rgba(16,15,31,0) 70%,var(--bg) 100%)}
 .hero .inner{max-width:620px}
@@ -69,7 +72,7 @@ footer .wrap img{width:36px;height:36px;border-radius:8px}
 </style>
 </head>
 <body>
-<header class="top"><div class="wrap"><a href="index.html" hreflang="en">English</a></div></header>
+<header class="top"><nav class="wrap" aria-label="Seitensprache"><a href="index.html" lang="en" hreflang="en" aria-label="English">EN</a><a href="de.html" lang="de" hreflang="de" aria-label="Deutsch" aria-current="page">DE</a><a href="fr.html" lang="fr" hreflang="fr" aria-label="Français">FR</a><a href="es.html" lang="es" hreflang="es" aria-label="Español">ES</a></nav></header>
 <main>
 <section class="hero" aria-label="TileBastion">
   <div class="wrap"><div class="inner">
@@ -85,6 +88,7 @@ footer .wrap img{width:36px;height:36px;border-radius:8px}
 <section id="trailer"><div class="wrap">
   <h2>Zwölf Sekunden, eine Entscheidung</h2>
   <p class="lead">Dieselbe Stellung, dieselben Milben, zwei Wege: Auf dem kurzen Weg erreichen sie das Herz. Eine Sperre schickt sie über den Südbogen durch ein zweites Feuerfeld.</p>
+
   <div class="video"><video controls preload="metadata" playsinline poster="img/poster_de.jpg" width="1920" height="1080"><source src="video/trailer_de.mp4" type="video/mp4"></video></div>
 </div></section>
 
@@ -132,7 +136,6 @@ footer .wrap img{width:36px;height:36px;border-radius:8px}
   <span>© 2026 Minh Nguyen Studios</span>
   <span>Erstellt mit der Godot Engine.</span>
   <span>Diese Seite setzt keine Cookies und lädt keine Inhalte von Drittanbietern.</span>
-  <a href="index.html">English</a>
 </div>
 <div class="minh-studio">
 <a href="https://minh.systems/" aria-label="Minh Nguyen Studios"><img src="https://minh.systems/brand/minh_studios_wortmarke_dunkel.svg" alt="Minh Nguyen Studios" width="240" height="52"></a>

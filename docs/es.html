@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TileBastion: defensa de torres con losetas</title>
+<meta name="description" content="TileBastion es un roguelite de defensa de torres para Windows. Coloca losetas para trazar caminos y situar tus torres.">
+<meta property="og:title" content="TileBastion">
+<meta property="og:description" content="TileBastion es un roguelite de defensa de torres para Windows. Coloca losetas para trazar caminos y situar tus torres.">
+<meta property="og:image" content="img/hero.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/icon.png">
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="alternate" hreflang="de" href="de.html">
+<link rel="alternate" hreflang="fr" href="fr.html">
+<link rel="alternate" hreflang="es" href="es.html">
+<style>
+:root{--bg:#100f1f;--panel:#1b1933;--brass:#f4d18a;--brass2:#c9974a;--turq:#6fe3d6;--text:#e9e4f5;--muted:#a9a3c4;--line:#3a3460}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--turq)}a:focus-visible,video:focus-visible{outline:3px solid var(--turq);outline-offset:3px}img,video{max-width:100%;height:auto;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+header.top{position:absolute;top:0;left:0;right:0;z-index:5}
+header.top .wrap{display:flex;justify-content:flex-end;gap:7px;flex-wrap:wrap;padding-top:16px}
+header.top a{display:inline-flex;align-items:center;min-height:44px;color:var(--text);text-decoration:none;font-size:15px;background:rgba(16,15,31,.65);padding:6px 9px;border-radius:8px;border:1px solid var(--line)}
+header.top a[aria-current]{background:var(--brass);color:var(--bg);border-color:var(--brass)}
+.hero{position:relative;min-height:min(760px,85vh);display:flex;align-items:center;background:#100f1f url(img/hero.jpg) 70% center/cover no-repeat}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,15,31,.94) 0%,rgba(16,15,31,.86) 38%,rgba(16,15,31,.25) 70%,rgba(16,15,31,.1) 100%),linear-gradient(180deg,rgba(16,15,31,0) 70%,var(--bg) 100%)}
+.hero .inner{max-width:620px}
+@media (max-width:760px){.hero:after{background:linear-gradient(180deg,rgba(16,15,31,.55) 0%,rgba(16,15,31,.92) 55%,var(--bg) 100%)}.hero{align-items:flex-end}}
+.hero .wrap{position:relative;z-index:1;padding:90px 22px 44px;width:100%}
+.hero img.logo{width:min(520px,80vw);height:auto;filter:drop-shadow(0 4px 18px rgba(0,0,0,.6))}
+.badge{display:inline-block;font-size:14px;letter-spacing:.04em;color:var(--bg);background:var(--turq);border-radius:999px;padding:3px 12px;font-weight:600;margin:14px 0 6px}
+.tagline{color:var(--turq);font-size:19px;margin:4px 0 10px}
+.lead{max-width:680px;font-size:19px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.btn{display:inline-block;text-decoration:none;font-weight:600;padding:11px 20px;border-radius:10px;border:2px solid var(--brass);color:var(--bg);background:var(--brass)}
+.ms img{height:52px;width:auto}
+.btn.ghost{background:rgba(16,15,31,.64);color:var(--brass)}
+.hero .gallery-link{display:inline-flex;align-items:center;min-height:44px;padding:4px 2px;color:var(--brass);font-size:15px;text-underline-offset:4px;margin-top:3px}
+#trailer{padding-top:32px}
+#trailer p{max-width:60ch;margin-bottom:24px}
+section{padding:64px 0}
+h2{font-family:Georgia,"Times New Roman",serif;color:var(--brass);font-size:34px;margin:0 0 14px;font-weight:600}
+h3{color:var(--brass);margin:12px 0 6px;font-size:21px}
+.video{border:2px solid var(--brass2);border-radius:14px;overflow:hidden;background:#000}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}@media (max-width:700px){.grid{grid-template-columns:1fr}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.card .txt{padding:4px 18px 18px}.card p{margin:0;color:var(--muted)}
+.split{display:grid;grid-template-columns:1.1fr 1fr;gap:30px;align-items:center}
+.split img{border-radius:14px;border:1px solid var(--line)}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:16px}
+.gallery a{display:block;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+.gallery img{transition:transform .25s}.gallery a:hover img{transform:scale(1.03)}
+.note{color:var(--muted);font-size:15px}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:8px 22px;margin:0}
+dt{color:var(--brass);font-weight:600}dd{margin:0}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center}
+footer .wrap img{width:36px;height:36px;border-radius:8px}
+.minh-studio{text-align:center;font-size:14px;margin-top:22px}.minh-studio a{color:var(--muted)}.minh-studio img{width:240px;max-width:80%;height:auto;margin:6px auto 8px}
+@media (max-width:760px){
+.split{grid-template-columns:1fr}h2{font-size:28px}.hero{min-height:0}
+.hero .wrap{padding-top:100px;padding-bottom:22px}
+.hero .tagline,.hero .lead{font-size:17px}
+.hero .lead{max-width:42ch;margin:12px 0}
+.hero .btns{display:grid;grid-template-columns:minmax(0,320px);gap:10px}
+.hero .btn{text-align:center;padding:11px 12px}
+#trailer{padding-top:24px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.gallery img{transition:none}}
+</style>
+</head>
+<body>
+<header class="top"><nav class="wrap" aria-label="Idioma de la página"><a href="index.html" lang="en" hreflang="en" aria-label="English">EN</a><a href="de.html" lang="de" hreflang="de" aria-label="Deutsch">DE</a><a href="fr.html" lang="fr" hreflang="fr" aria-label="Français">FR</a><a href="es.html" lang="es" hreflang="es" aria-label="Español" aria-current="page">ES</a></nav></header>
+<main>
+<section class="hero" aria-label="TileBastion">
+  <div class="wrap"><div class="inner">
+    <h1 style="margin:0"><img class="logo" src="img/logo.png" alt="TileBastion" width="1200" height="320"></h1>
+    <span class="badge">Disponible para PC con Windows</span>
+    <p class="tagline">Un juego de defensa de torres con una mano de losetas.</p>
+    <p class="lead">Tres losetas y hasta dos acciones de construcción antes de la siguiente oleada. ¿Colocas otra torre o haces que el enjambre pase más tiempo al alcance de las que ya tienes?</p>
+    <div class="btns"><a class="btn" href="https://apps.microsoft.com/detail/9P6Z8G17C1JF?hl=es-es" target="_blank" rel="noopener">Ver en Microsoft Store</a><a class="btn ghost" href="#trailer">Ver el vídeo de 12 segundos</a></div>
+    <a class="gallery-link" href="#gallery">Ver capturas</a>
+  </div></div>
+</section>
+
+<section id="trailer"><div class="wrap">
+  <h2>Doce segundos, dos rutas</h2>
+  <p class="lead">Por el camino directo, los ácaros llegan al corazón del bastión. Un bloqueo desvía al enjambre por el arco sur y lo pone al alcance de las torres.</p>
+<p class="note">El vídeo y las capturas muestran la interfaz en inglés.</p>
+  <div class="video"><video controls preload="metadata" playsinline poster="img/poster_en.jpg" width="1920" height="1080"><source src="video/trailer_en.mp4" type="video/mp4"></video></div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Cómo se juega</h2>
+  <div class="grid">
+<article class="card"><img src="img/en_lever_after.jpg" alt="Tras activar el desvío, el enjambre pasa delante de las torres" loading="lazy" width="1600" height="900"><div class="txt"><h3>Aprovecha el desvío</h3><p>Si hay otra ruta disponible, puedes cambiar el desvío en plena oleada. Merece la pena si tus torres tienen el nuevo tramo a su alcance.</p></div></article>
+<article class="card"><img src="img/en_dock.jpg" alt="Tres puntos para ampliar la isla" loading="lazy" width="1600" height="900"><div class="txt"><h3>Construye con pocas losetas</h3><p>Traza caminos, coloca torres o guarda una loseta para más tarde. Amplía la isla para tener más espacio.</p></div></article>
+<article class="card"><img src="img/en_relic.jpg" alt="Elección de reliquia tras la segunda oleada" loading="lazy" width="1600" height="900"><div class="txt"><h3>Elige una reliquia tras la segunda oleada</h3><p>Los cuatro bastiones tienen mapas iniciales distintos. Si quieres más dificultad, elige un juramento superior.</p></div></article>
+<article class="card"><img src="img/en_boss.jpg" alt="El Monarca de la Niebla en la oleada 12" loading="lazy" width="1600" height="900"><div class="txt"><h3>Aguanta hasta el amanecer</h3><p>Sobrevive a doce oleadas nocturnas y enfréntate al Monarca de la Niebla.</p></div></article>
+  </div>
+</div></section>
+
+<section><div class="wrap split">
+  <div><h2>El rompecabezas del desvío</h2><p>Prueba el rompecabezas en el menú principal. El corazón del bastión empieza con 22 puntos. Si el enjambre pasa por la ruta directa, quedan 14. Si lo obligas a pasar bajo el fuego de otras torres, quedan 18.</p></div>
+  <img src="img/en_puzzle.jpg" alt="Resultado del rompecabezas con el bloqueo" loading="lazy" width="1600" height="900">
+</div></section>
+
+<section id="gallery"><div class="wrap">
+  <h2>Capturas del juego</h2>
+  <div class="gallery">
+<a href="img/en_lever.jpg"><img src="img/en_lever.jpg" alt="Las flechas turquesa muestran una ruta alternativa" loading="lazy" width="1600" height="900"></a>
+<a href="img/en_lever_after.jpg"><img src="img/en_lever_after.jpg" alt="Tras activar el desvío, el enjambre pasa delante de las torres" loading="lazy" width="1600" height="900"></a>
+<a href="img/en_build.jpg"><img src="img/en_build.jpg" alt="Fase de construcción con tres losetas" loading="lazy" width="1600" height="900"></a>
+<a href="img/en_combat.jpg"><img src="img/en_combat.jpg" alt="Combate en la novena oleada" loading="lazy" width="1600" height="900"></a>
+<a href="img/en_relic.jpg"><img src="img/en_relic.jpg" alt="Elección de reliquia tras la segunda oleada" loading="lazy" width="1600" height="900"></a>
+<a href="img/en_boss.jpg"><img src="img/en_boss.jpg" alt="El Monarca de la Niebla en la oleada 12" loading="lazy" width="1600" height="900"></a>
+  </div>
+  <p class="note">Imágenes tomadas en el juego.</p>
+</div></section>
+
+<section><div class="wrap split">
+  <div><h2>Datos del juego</h2><dl>
+<dt>Género</dt><dd>Defensa de torres, roguelite y colocación de losetas</dd>
+<dt>Plataforma</dt><dd>PC con Windows (Microsoft Store)</dd>
+<dt>Partidas</dt><dd>12 oleadas nocturnas, 4 bastiones y juramentos de dificultad</dd>
+<dt>Extras</dt><dd>Reto diario, códigos de partida para compartir y rompecabezas del desvío</dd>
+<dt>Controles</dt><dd>Ratón y teclado. Compatibilidad con mando en fase de pruebas.</dd>
+  </dl></div>
+  <div><h2>Dónde conseguirlo</h2><p>Consulta el precio para Windows en la ficha de Microsoft Store.</p><div class="btns"><a class="btn" href="https://apps.microsoft.com/detail/9P6Z8G17C1JF?hl=es-es" target="_blank" rel="noopener">Ver en Microsoft Store</a></div></div>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <img src="img/icon.png" alt="" width="36" height="36">
+  <span>© 2026 Minh Nguyen Studios</span>
+  <span>Creado con Godot.</span>
+  <span>Esta página no guarda cookies.</span>
+</div>
+<div class="minh-studio">
+<a href="https://minh.systems/" aria-label="Minh Nguyen Studios"><img src="https://minh.systems/brand/minh_studios_wortmarke_dunkel.svg" alt="Minh Nguyen Studios" width="240" height="52"></a>
+<a href="https://minh.systems/impressum/">Aviso legal</a> · <a href="https://minh.systems/datenschutz/">Privacidad</a>
+</div></footer>
+</body>
+</html>

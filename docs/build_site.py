@@ -81,6 +81,71 @@ T = {
     },
 }
 
+T["fr"] = {
+    "file": "fr.html", "ms": "fr-fr", "html_lang": "fr",
+    "title": "TileBastion : défense de tours et pose de tuiles",
+    "desc": "TileBastion est un roguelite de défense de tours pour PC Windows. Posez des tuiles pour tracer des passages et placer vos tours.",
+    "status": "Disponible sur PC Windows",
+    "tagline": "Un jeu de défense de tours où tout commence par une main de tuiles.",
+    "lead": "Trois tuiles et jusqu’à deux actions de construction avant la prochaine vague. Allez-vous poser une tour de plus ou prolonger le passage de l’essaim à portée de celles déjà en place ?",
+    "cta_store": "Voir sur le Microsoft Store", "cta_trailer": "Voir le clip de 12 secondes", "cta_github": "Voir les captures",
+    "trailer_h": "Douze secondes, deux itinéraires",
+    "trailer_p": "Sur le trajet direct, les acariens atteignent le cœur de du bastion. Un obstacle les détourne vers la boucle sud, dans le champ de tir de vos tours.",
+    "media_note": "Le clip et les captures montrent l’interface en anglais.",
+    "features_h": "Comment se déroule une partie",
+    "features": [
+        ("Faire un détour utile", "Quand un autre trajet est possible, changez l’aiguillage pendant la vague. Le détour vaut le coup si vos tours couvrent le nouveau passage.", "lever_after"),
+        ("Construire avec peu de tuiles", "Tracez un passage, posez une tour ou gardez une tuile pour plus tard. Agrandissez votre île pour gagner de la place.", "dock"),
+        ("Choisir une relique après la vague 2", "Les quatre bastions ont des cartes de départ différentes. Choisissez un serment plus exigeant pour augmenter la difficulté.", "relic"),
+        ("Tenir jusqu’à l’aube", "Survivez à douze vagues nocturnes et affrontez le Monarque de la brume.", "boss"),
+    ],
+    "puzzle_h": "Le casse-tête de l’aiguillage",
+    "puzzle_p": "Dans le menu principal, essayez le casse-tête. Le cœur du bastion démarre à 22 points. En laissant l’essaim suivre le trajet direct, il en reste 14. Avec l’obstacle qui le pousse dans un second champ de tir, il en reste 18.",
+    "gallery_h": "Captures du jeu", "gallery_note": "Images prises dans le jeu.",
+    "facts_h": "En bref",
+    "facts": [("Genre", "Défense de tours, roguelite, pose de tuiles"), ("Plateforme", "PC Windows (Microsoft Store)"),
+              ("Parties", "12 vagues nocturnes, 4 bastions, serments de difficulté"), ("Inclus", "Défi quotidien, codes de partie à partager et casse-tête de l’aiguillage"),
+              ("Commandes", "Souris et clavier ; prise en charge de la manette en cours de test")],
+    "status_h": "Où acheter le jeu ?", "status_p": "Le prix pour PC Windows est indiqué sur la fiche du Microsoft Store.",
+    "privacy_link": "Confidentialité", "legal": "Mentions légales", "privacy": "Ce site ne dépose aucun cookie.", "made": "Créé avec Godot.",
+    "alt": {"lever": "Les flèches turquoise montrent un autre trajet", "lever_after": "Après le changement d’aiguillage, l’essaim fait un détour devant les tours",
+            "combat": "Combat à la neuvième vague", "relic": "Choix d’une relique après la deuxième vague", "dock": "Trois points où agrandir l’île",
+            "boss": "Le Monarque de la brume à la vague 12", "build": "Phase de construction avec trois tuiles", "puzzle": "Résultat du casse-tête avec l’obstacle"},
+}
+T["es"] = {
+    "file": "es.html", "ms": "es-es", "html_lang": "es",
+    "title": "TileBastion: defensa de torres con losetas",
+    "desc": "TileBastion es un roguelite de defensa de torres para Windows. Coloca losetas para trazar caminos y situar tus torres.",
+    "status": "Disponible para PC con Windows",
+    "tagline": "Un juego de defensa de torres con una mano de losetas.",
+    "lead": "Tres losetas y hasta dos acciones de construcción antes de la siguiente oleada. ¿Colocas otra torre o haces que el enjambre pase más tiempo al alcance de las que ya tienes?",
+    "cta_store": "Ver en Microsoft Store", "cta_trailer": "Ver el vídeo de 12 segundos", "cta_github": "Ver capturas",
+    "trailer_h": "Doce segundos, dos rutas",
+    "trailer_p": "Por el camino directo, los ácaros llegan al corazón del bastión. Un bloqueo desvía al enjambre por el arco sur y lo pone al alcance de las torres.",
+    "media_note": "El vídeo y las capturas muestran la interfaz en inglés.",
+    "features_h": "Cómo se juega",
+    "features": [
+        ("Aprovecha el desvío", "Si hay otra ruta disponible, puedes cambiar el desvío en plena oleada. Merece la pena si tus torres tienen el nuevo tramo a su alcance.", "lever_after"),
+        ("Construye con pocas losetas", "Traza caminos, coloca torres o guarda una loseta para más tarde. Amplía la isla para tener más espacio.", "dock"),
+        ("Elige una reliquia tras la segunda oleada", "Los cuatro bastiones tienen mapas iniciales distintos. Si quieres más dificultad, elige un juramento superior.", "relic"),
+        ("Aguanta hasta el amanecer", "Sobrevive a doce oleadas nocturnas y enfréntate al Monarca de la Niebla.", "boss"),
+    ],
+    "puzzle_h": "El rompecabezas del desvío",
+    "puzzle_p": "Prueba el rompecabezas en el menú principal. El corazón del bastión empieza con 22 puntos. Si el enjambre pasa por la ruta directa, quedan 14. Si lo obligas a pasar bajo el fuego de otras torres, quedan 18.",
+    "gallery_h": "Capturas del juego", "gallery_note": "Imágenes tomadas en el juego.",
+    "facts_h": "Datos del juego",
+    "facts": [("Género", "Defensa de torres, roguelite y colocación de losetas"), ("Plataforma", "PC con Windows (Microsoft Store)"),
+              ("Partidas", "12 oleadas nocturnas, 4 bastiones y juramentos de dificultad"), ("Extras", "Reto diario, códigos de partida para compartir y rompecabezas del desvío"),
+              ("Controles", "Ratón y teclado. Compatibilidad con mando en fase de pruebas.")],
+    "status_h": "Dónde conseguirlo", "status_p": "Consulta el precio para Windows en la ficha de Microsoft Store.",
+    "privacy_link": "Privacidad", "legal": "Aviso legal", "privacy": "Esta página no guarda cookies.", "made": "Creado con Godot.",
+    "alt": {"lever": "Las flechas turquesa muestran una ruta alternativa", "lever_after": "Tras activar el desvío, el enjambre pasa delante de las torres",
+            "combat": "Combate en la novena oleada", "relic": "Elección de reliquia tras la segunda oleada", "dock": "Tres puntos para ampliar la isla",
+            "boss": "El Monarca de la Niebla en la oleada 12", "build": "Fase de construcción con tres losetas", "puzzle": "Resultado del rompecabezas con el bloqueo"},
+}
+
+LANG_NAMES = {"en": "English", "de": "Deutsch", "fr": "Français", "es": "Español"}
+
 
 CSS = """
 :root{--bg:#100f1f;--panel:#1b1933;--brass:#f4d18a;--brass2:#c9974a;--turq:#6fe3d6;--text:#e9e4f5;--muted:#a9a3c4;--line:#3a3460}
@@ -89,8 +154,9 @@ body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 system-ui,-ap
 a{color:var(--turq)}a:focus-visible,video:focus-visible{outline:3px solid var(--turq);outline-offset:3px}img,video{max-width:100%;height:auto;display:block}
 .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
 header.top{position:absolute;top:0;left:0;right:0;z-index:5}
-header.top .wrap{display:flex;justify-content:flex-end;gap:18px;padding-top:16px}
-header.top a{display:inline-flex;align-items:center;min-height:44px;color:var(--text);text-decoration:none;font-size:15px;background:rgba(16,15,31,.65);padding:6px 12px;border-radius:8px;border:1px solid var(--line)}
+header.top .wrap{display:flex;justify-content:flex-end;gap:7px;flex-wrap:wrap;padding-top:16px}
+header.top a{display:inline-flex;align-items:center;min-height:44px;color:var(--text);text-decoration:none;font-size:15px;background:rgba(16,15,31,.65);padding:6px 9px;border-radius:8px;border:1px solid var(--line)}
+header.top a[aria-current]{background:var(--brass);color:var(--bg);border-color:var(--brass)}
 .hero{position:relative;min-height:min(760px,85vh);display:flex;align-items:center;background:#100f1f url(img/hero.jpg) 70% center/cover no-repeat}
 .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,15,31,.94) 0%,rgba(16,15,31,.86) 38%,rgba(16,15,31,.25) 70%,rgba(16,15,31,.1) 100%),linear-gradient(180deg,rgba(16,15,31,0) 70%,var(--bg) 100%)}
 .hero .inner{max-width:620px}
@@ -142,14 +208,28 @@ footer .wrap img{width:36px;height:36px;border-radius:8px}
 def page(lang: str) -> str:
     t = T[lang]
     alt = t["alt"]
+    media = lang if lang in ("de", "en") else "en"
+    url = f'https://apps.microsoft.com/detail/9P6Z8G17C1JF?hl={t["ms"]}'
+    alternates = '\n'.join(f'<link rel="alternate" hreflang="{k}" href="{v["file"]}">' for k, v in T.items())
+    picker = "".join(
+        f'<a href="{T[k]["file"]}" lang="{k}" hreflang="{k}" aria-label="{name}"'
+        + (' aria-current="page"' if k == lang else "") + f'>{k.upper()}</a>'
+        for k, name in LANG_NAMES.items()
+    )
+    languages = {"en": "Page language", "de": "Seitensprache", "fr": "Langue de la page", "es": "Idioma de la página"}
+    note = f'<p class="note">{t["media_note"]}</p>' if "media_note" in t else ""
+
     feats = "\n".join(
-        f'<article class="card"><img src="img/{lang}_{img}.jpg" alt="{alt[img]}" loading="lazy" width="1600" height="900">'
+        f'<article class="card"><img src="img/{media}_{img}.jpg" alt="{alt[img]}" loading="lazy" width="1600" height="900">'
         f'<div class="txt"><h3>{h}</h3><p>{p}</p></div></article>' for h, p, img in t["features"])
     gal = "\n".join(
-        f'<a href="img/{lang}_{k}.jpg"><img src="img/{lang}_{k}.jpg" alt="{alt[k]}" loading="lazy" width="1600" height="900"></a>'
+        f'<a href="img/{media}_{k}.jpg"><img src="img/{media}_{k}.jpg" alt="{alt[k]}" loading="lazy" width="1600" height="900"></a>'
         for k in ["lever", "lever_after", "build", "combat", "relic", "boss"])
-    ms = (f'<a class="ms" href="https://apps.microsoft.com/detail/9P6Z8G17C1JF?hl={t["ms"]}" target="_blank" rel="noopener">'
-          f'<img src="img/ms-store-{lang}.svg" alt="{t["ms_alt"]}" width="200" height="72"></a>')
+    if "ms_alt" in t:
+        ms = (f'<a class="ms" href="{url}" target="_blank" rel="noopener">'
+              f'<img src="img/ms-store-{lang}.svg" alt="{t["ms_alt"]}" width="200" height="72"></a>')
+    else:
+        ms = f'<a class="btn" href="{url}" target="_blank" rel="noopener">{t["cta_store"]}</a>'
     facts = "\n".join(f"<dt>{a}</dt><dd>{b}</dd>" for a, b in t["facts"])
     return f"""<!DOCTYPE html>
 <html lang="{t['html_lang']}">
@@ -163,12 +243,11 @@ def page(lang: str) -> str:
 <meta property="og:image" content="img/hero.jpg">
 <meta property="og:type" content="website">
 <link rel="icon" href="img/icon.png">
-<link rel="alternate" hreflang="en" href="index.html">
-<link rel="alternate" hreflang="de" href="de.html">
+{alternates}
 <style>{CSS}</style>
 </head>
 <body>
-<header class="top"><div class="wrap"><a href="{t['other']}" hreflang="{'de' if lang == 'en' else 'en'}">{t['other_label']}</a></div></header>
+<header class="top"><nav class="wrap" aria-label="{languages[lang]}">{picker}</nav></header>
 <main>
 <section class="hero" aria-label="TileBastion">
   <div class="wrap"><div class="inner">
@@ -184,7 +263,8 @@ def page(lang: str) -> str:
 <section id="trailer"><div class="wrap">
   <h2>{t['trailer_h']}</h2>
   <p class="lead">{t['trailer_p']}</p>
-  <div class="video"><video controls preload="metadata" playsinline poster="img/poster_{lang}.jpg" width="1920" height="1080"><source src="video/trailer_{lang}.mp4" type="video/mp4"></video></div>
+{note}
+  <div class="video"><video controls preload="metadata" playsinline poster="img/poster_{media}.jpg" width="1920" height="1080"><source src="video/trailer_{media}.mp4" type="video/mp4"></video></div>
 </div></section>
 
 <section><div class="wrap">
@@ -196,7 +276,7 @@ def page(lang: str) -> str:
 
 <section><div class="wrap split">
   <div><h2>{t['puzzle_h']}</h2><p>{t['puzzle_p']}</p></div>
-  <img src="img/{lang}_puzzle.jpg" alt="{alt['puzzle']}" loading="lazy" width="1600" height="900">
+  <img src="img/{media}_puzzle.jpg" alt="{alt['puzzle']}" loading="lazy" width="1600" height="900">
 </div></section>
 
 <section id="gallery"><div class="wrap">
@@ -219,11 +299,10 @@ def page(lang: str) -> str:
   <span>© 2026 Minh Nguyen Studios</span>
   <span>{t['made']}</span>
   <span>{t['privacy']}</span>
-  <a href="{t['other']}">{t['other_label']}</a>
 </div>
 <div class="minh-studio">
 <a href="https://minh.systems/" aria-label="Minh Nguyen Studios"><img src="https://minh.systems/brand/minh_studios_wortmarke_dunkel.svg" alt="Minh Nguyen Studios" width="240" height="52"></a>
-<a href="https://minh.systems/impressum/">Impressum</a> · <a href="https://minh.systems/datenschutz/">{t['privacy_link']}</a>
+<a href="https://minh.systems/impressum/">{t.get("legal", "Legal notice" if lang == "en" else "Impressum")}</a> · <a href="https://minh.systems/datenschutz/">{t['privacy_link']}</a>
 </div></footer>
 </body>
 </html>
