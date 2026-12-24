@@ -69,6 +69,24 @@ footer .wrap img{width:36px;height:36px;border-radius:8px}
 #trailer{padding-top:24px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.gallery img{transition:none}}
+
+/* Trailer-Bühne und Schleifen (film.js) */
+.film{position:relative;margin:0;aspect-ratio:16/9;background:#000;overflow:hidden;border-radius:var(--film-r,12px);box-shadow:var(--film-schatten,0 24px 70px #0009)}
+.film video{display:block;width:100%;height:100%;object-fit:cover;border:0;border-radius:0;box-shadow:none;aspect-ratio:auto}
+.film.an video{object-fit:contain}
+.film:not(.an)::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 50%,#0000 20%,#0006 100%);pointer-events:none}
+.film-start{position:absolute;inset:0;z-index:2;width:100%;height:100%;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+.film-start svg{width:clamp(64px,9vw,104px);height:auto;padding:clamp(14px,2vw,24px);box-sizing:border-box;border-radius:50%;background:var(--film-farbe,#fff);fill:var(--film-pfeil,#111);box-shadow:0 10px 40px #000a,0 0 0 10px #ffffff24;transition:transform .25s}
+.film-start:hover svg{transform:scale(1.08)}
+.film-start:focus-visible{outline:3px solid var(--film-farbe,#fff);outline-offset:-6px}
+.film.an .film-start{display:none}
+.schleife{position:relative;margin:0;aspect-ratio:16/9;overflow:hidden;background:#0003}
+.schleife video{display:block;width:100%;height:100%;object-fit:cover}
+@media(prefers-reduced-motion:reduce){.film-start svg{transition:none}}
+:root{--film-r:14px;--film-farbe:#f4d18a;--film-pfeil:#100f1f;--film-schatten:0 30px 90px #000a,0 0 0 2px var(--brass2)}
+.kino{padding-bottom:36px}.kino h2{text-align:center;font-size:clamp(28px,4vw,44px);margin-bottom:26px}
+.clip .video{max-width:860px}
+@media (max-width:760px){.kino .wrap{padding:0;--film-r:0px}.kino h2{padding:0 22px}}
 </style>
 </head>
 <body>
@@ -80,12 +98,17 @@ footer .wrap img{width:36px;height:36px;border-radius:8px}
     <span class="badge">Disponible para PC con Windows</span>
     <p class="tagline">Un juego de defensa de torres con una mano de losetas.</p>
     <p class="lead">Tres losetas y hasta dos acciones de construcción antes de la siguiente oleada. ¿Colocas otra torre o haces que el enjambre pase más tiempo al alcance de las que ya tienes?</p>
-    <div class="btns"><a class="btn" href="https://apps.microsoft.com/detail/9P6Z8G17C1JF?hl=es-es" target="_blank" rel="noopener">Ver en Microsoft Store</a><a class="btn ghost" href="#trailer">Ver el vídeo de 12 segundos</a></div>
+    <div class="btns"><a class="btn" href="https://apps.microsoft.com/detail/9P6Z8G17C1JF?hl=es-es" target="_blank" rel="noopener">Ver en Microsoft Store</a><a class="btn ghost" href="#trailer">Ver el tráiler</a></div>
     <a class="gallery-link" href="#gallery">Ver capturas</a>
   </div></div>
 </section>
 
-<section id="trailer"><div class="wrap">
+<section id="trailer" class="kino"><div class="wrap">
+  <h2>Doce oleadas hasta el amanecer</h2>
+  <div class="film"><video data-film="video/film_en_{h}.mp4" data-poster="img/film_en.jpg" data-titel-de="Tráiler de TileBastion, 26 segundos" data-titel-en="Tráiler de TileBastion, 26 segundos" poster="img/film_en.jpg" controls playsinline preload="none"><source src="video/film_en_720.mp4" type="video/mp4"></video></div>
+</div></section>
+
+<section class="clip"><div class="wrap">
   <h2>Doce segundos, dos rutas</h2>
   <p class="lead">Por el camino directo, los ácaros llegan al corazón del bastión. Un bloqueo desvía al enjambre por el arco sur y lo pone al alcance de las torres.</p>
 <p class="note">El vídeo y las capturas muestran la interfaz en inglés.</p>
@@ -141,5 +164,6 @@ footer .wrap img{width:36px;height:36px;border-radius:8px}
 <a href="https://minh.systems/" aria-label="Minh Nguyen Studios"><img src="https://minh.systems/brand/minh_studios_wortmarke_dunkel.svg" alt="Minh Nguyen Studios" width="240" height="52"></a>
 <a href="https://minh.systems/impressum/">Aviso legal</a> · <a href="https://minh.systems/datenschutz/">Privacidad</a>
 </div></footer>
+<script src="film.js"></script>
 </body>
 </html>

@@ -12,7 +12,7 @@ T = {
         "status": "Out now · Windows PC",
         "tagline": "Tower defense with a hand of tiles.",
         "lead": "Three tiles, up to two builds before the next wave. Do you place another tower, or give the ones you have another shot at the swarm?",
-        "cta_store": "View on Microsoft Store", "cta_trailer": "Watch the 12-second clip", "cta_github": "See screenshots",
+        "cta_store": "View on Microsoft Store", "cta_trailer": "Watch the trailer", "film_h": "Twelve waves until dawn", "film_t": "TileBastion trailer, 26 seconds", "cta_github": "See screenshots",
         "trailer_h": "Twelve seconds, one decision",
         "trailer_p": "The same position, the same mites, two routes: on the short route they reach the heart. A blockade sends them along the southern loop through a second field of fire.",
         "features_h": "How it plays",
@@ -49,7 +49,7 @@ T = {
         "status": "Jetzt erhältlich · Windows-PC",
         "tagline": "Tower Defense mit Plättchen auf der Hand.",
         "lead": "Drei Plättchen, bis zu zwei Bauzüge vor der nächsten Welle. Stellst du noch einen Turm auf oder lenkst du den Schwarm so, dass die vorhandenen Türme länger feuern können?",
-        "cta_store": "Zum Microsoft Store", "cta_trailer": "12-Sekunden-Clip ansehen", "cta_github": "Bilder ansehen",
+        "cta_store": "Zum Microsoft Store", "cta_trailer": "Trailer ansehen", "film_h": "Zwölf Wellen bis zum Morgengrauen", "film_t": "Trailer zu TileBastion, 26 Sekunden", "cta_github": "Bilder ansehen",
         "trailer_h": "Zwölf Sekunden, eine Entscheidung",
         "trailer_p": "Dieselbe Stellung, dieselben Milben, zwei Wege: Auf dem kurzen Weg erreichen sie das Herz. Eine Sperre schickt sie über den Südbogen durch ein zweites Feuerfeld.",
         "features_h": "So spielt es sich",
@@ -88,7 +88,7 @@ T["fr"] = {
     "status": "Disponible sur PC Windows",
     "tagline": "Un jeu de défense de tours où tout commence par une main de tuiles.",
     "lead": "Trois tuiles et jusqu’à deux actions de construction avant la prochaine vague. Allez-vous poser une tour de plus ou prolonger le passage de l’essaim à portée de celles déjà en place ?",
-    "cta_store": "Voir sur le Microsoft Store", "cta_trailer": "Voir le clip de 12 secondes", "cta_github": "Voir les captures",
+    "cta_store": "Voir sur le Microsoft Store", "cta_trailer": "Voir la bande-annonce", "film_h": "Douze vagues avant l’aube", "film_t": "Bande-annonce de TileBastion, 26 secondes", "cta_github": "Voir les captures",
     "trailer_h": "Douze secondes, deux itinéraires",
     "trailer_p": "Sur le trajet direct, les acariens atteignent le cœur de du bastion. Un obstacle les détourne vers la boucle sud, dans le champ de tir de vos tours.",
     "media_note": "Le clip et les captures montrent l’interface en anglais.",
@@ -119,7 +119,7 @@ T["es"] = {
     "status": "Disponible para PC con Windows",
     "tagline": "Un juego de defensa de torres con una mano de losetas.",
     "lead": "Tres losetas y hasta dos acciones de construcción antes de la siguiente oleada. ¿Colocas otra torre o haces que el enjambre pase más tiempo al alcance de las que ya tienes?",
-    "cta_store": "Ver en Microsoft Store", "cta_trailer": "Ver el vídeo de 12 segundos", "cta_github": "Ver capturas",
+    "cta_store": "Ver en Microsoft Store", "cta_trailer": "Ver el tráiler", "film_h": "Doce oleadas hasta el amanecer", "film_t": "Tráiler de TileBastion, 26 segundos", "cta_github": "Ver capturas",
     "trailer_h": "Doce segundos, dos rutas",
     "trailer_p": "Por el camino directo, los ácaros llegan al corazón del bastión. Un bloqueo desvía al enjambre por el arco sur y lo pone al alcance de las torres.",
     "media_note": "El vídeo y las capturas muestran la interfaz en inglés.",
@@ -202,6 +202,24 @@ footer .wrap img{width:36px;height:36px;border-radius:8px}
 #trailer{padding-top:24px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.gallery img{transition:none}}
+
+/* Trailer-Bühne und Schleifen (film.js) */
+.film{position:relative;margin:0;aspect-ratio:16/9;background:#000;overflow:hidden;border-radius:var(--film-r,12px);box-shadow:var(--film-schatten,0 24px 70px #0009)}
+.film video{display:block;width:100%;height:100%;object-fit:cover;border:0;border-radius:0;box-shadow:none;aspect-ratio:auto}
+.film.an video{object-fit:contain}
+.film:not(.an)::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 50%,#0000 20%,#0006 100%);pointer-events:none}
+.film-start{position:absolute;inset:0;z-index:2;width:100%;height:100%;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+.film-start svg{width:clamp(64px,9vw,104px);height:auto;padding:clamp(14px,2vw,24px);box-sizing:border-box;border-radius:50%;background:var(--film-farbe,#fff);fill:var(--film-pfeil,#111);box-shadow:0 10px 40px #000a,0 0 0 10px #ffffff24;transition:transform .25s}
+.film-start:hover svg{transform:scale(1.08)}
+.film-start:focus-visible{outline:3px solid var(--film-farbe,#fff);outline-offset:-6px}
+.film.an .film-start{display:none}
+.schleife{position:relative;margin:0;aspect-ratio:16/9;overflow:hidden;background:#0003}
+.schleife video{display:block;width:100%;height:100%;object-fit:cover}
+@media(prefers-reduced-motion:reduce){.film-start svg{transition:none}}
+:root{--film-r:14px;--film-farbe:#f4d18a;--film-pfeil:#100f1f;--film-schatten:0 30px 90px #000a,0 0 0 2px var(--brass2)}
+.kino{padding-bottom:36px}.kino h2{text-align:center;font-size:clamp(28px,4vw,44px);margin-bottom:26px}
+.clip .video{max-width:860px}
+@media (max-width:760px){.kino .wrap{padding:0;--film-r:0px}.kino h2{padding:0 22px}}
 """
 
 
@@ -260,7 +278,12 @@ def page(lang: str) -> str:
   </div></div>
 </section>
 
-<section id="trailer"><div class="wrap">
+<section id="trailer" class="kino"><div class="wrap">
+  <h2>{t['film_h']}</h2>
+  <div class="film"><video data-film="video/film_{media}_{{h}}.mp4" data-poster="img/film_{media}.jpg" data-titel-de="{t['film_t']}" data-titel-en="{t['film_t']}" poster="img/film_{media}.jpg" controls playsinline preload="none"><source src="video/film_{media}_720.mp4" type="video/mp4"></video></div>
+</div></section>
+
+<section class="clip"><div class="wrap">
   <h2>{t['trailer_h']}</h2>
   <p class="lead">{t['trailer_p']}</p>
 {note}
@@ -304,6 +327,7 @@ def page(lang: str) -> str:
 <a href="https://minh.systems/" aria-label="Minh Nguyen Studios"><img src="https://minh.systems/brand/minh_studios_wortmarke_dunkel.svg" alt="Minh Nguyen Studios" width="240" height="52"></a>
 <a href="https://minh.systems/impressum/">{t.get("legal", "Legal notice" if lang == "en" else "Impressum")}</a> · <a href="https://minh.systems/datenschutz/">{t['privacy_link']}</a>
 </div></footer>
+<script src="film.js"></script>
 </body>
 </html>
 """
